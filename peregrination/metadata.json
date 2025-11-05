@@ -1,0 +1,18 @@
+{
+  "id": "peregrination",
+  "title": "Pérégrination",
+  "artist": "Maxime Berthet",
+  "description": "Un voyage musical introspectif",
+  "duration": 0,
+  "cover": null,
+  "audio": "./audio.mp3",
+  "releaseDate": "2025-10-15",
+  "genre": "Electronic",
+  "stats": {
+    "listens": 0,
+    "shares": 0,
+    "comments": 0,
+    "uniqueListeners": 0
+  },
+  "createdAt": "2025-10-15T18:23:00Z"
+}

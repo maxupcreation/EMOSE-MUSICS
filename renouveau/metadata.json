@@ -1,0 +1,18 @@
+{
+  "id": "renouveau",
+  "title": "renouveau",
+  "artist": "Maxime Berthet",
+  "description": "Découvrez \"renouveau\"",
+  "duration": 139,
+  "cover": "./cover.jpg",
+  "audio": "./audio.mp3",
+  "releaseDate": "2025-10-10",
+  "genre": "Electronic",
+  "stats": {
+    "listens": 0,
+    "shares": 0,
+    "comments": 0,
+    "uniqueListeners": 0
+  },
+  "createdAt": "2025-10-10T16:44:24.807Z"
+}
